@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistance · CrocoLight</title>
+<meta name="description" content="Aide et contact pour le jeu CrocoLight.">
+<style>
+  :root {
+    --bg: #E7EEDD;
+    --text: #1D2A1A;
+    --muted: #5D6B55;
+    --line: #CBD6BE;
+    --accent: #2F6B3A;
+    --card: #F7FAF1;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151D12; --text: #F2F7EA; --muted: #A9B79E; --line: #2C3A27; --accent: #9BD07A; --card: #1D2A1A; }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+  .date, .intro { color: var(--muted); margin: 0 0 1.5rem; }
+  .contact { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; }
+  .contact p { margin: .25rem 0; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Assistance CrocoLight</h1>
+  <p class="intro">CrocoLight est un jeu de réflexion pour iPhone et Android : placez lanternes et miroirs pour faire éclore les œufs de croco.</p>
+
+  <div class="contact">
+    <p><strong>Une question, un problème, une idée ?</strong></p>
+    <p>Écrivez à <a href="mailto:cazomob.apps@gmail.com?subject=CrocoLight">cazomob.apps@gmail.com</a>.
+    Pour un problème, indiquez si possible votre modèle de téléphone, la version de CrocoLight (sur sa page dans l'App Store ou le Play Store) et le niveau concerné.</p>
+  </div>
+
+  <h2>Règles du jeu</h2>
+
+  <h3>Comment déplacer une pièce ?</h3>
+  <p>Posez le doigt sur une lanterne ou un miroir et faites-le glisser vers une case libre. Les pièces ne tournent pas : une lanterne garde sa direction, un miroir son orientation. C'est leur place qui compte.</p>
+
+  <h3>Quand un niveau est-il réussi ?</h3>
+  <p>Quand tous les œufs ont éclos et qu'aucun champignon ne brûle. Un œuf éclot quand il reçoit sa couleur, et seulement elle (la lettre sur l'œuf l'indique).</p>
+
+  <h3>Comment obtenir du jaune, du magenta ou du cyan ?</h3>
+  <p>En croisant deux rayons sur l'œuf : rouge + vert = jaune, rouge + bleu = magenta, vert + bleu = cyan.</p>
+
+  <h3>À quoi servent les champignons, les pierres et les gouttes de rosée ?</h3>
+  <ul>
+    <li>Les champignons vivent à l'ombre : un rayon qui les touche les brûle, et le niveau n'est pas réussi.</li>
+    <li>Les pierres arrêtent la lumière.</li>
+    <li>La goutte de rosée (en pointillés) dédouble le rayon : il la traverse et rebondit à la fois.</li>
+  </ul>
+
+  <h3>Je suis bloqué.</h3>
+  <p>Touchez « Indice » : le croco pose une pièce à la bonne place (entourée de jaune). « Recommencer » remet le jardin comme au départ. Les niveaux déjà réussis restent accessibles avec la flèche ‹.</p>
+
+  <h3>Qu'est-ce que le jardin du jour ?</h3>
+  <p>Un jardin différent chaque jour, le même pour tout le monde. Réussissez-le plusieurs jours de suite pour allonger votre série. Un jour manqué remet la série à zéro.</p>
+
+  <h3>Comment couper la musique ou les bruitages ?</h3>
+  <p>Avec les deux boutons en bas à droite de l'écran. Sur iPhone, le son respecte aussi le bouton silencieux.</p>
+
+  <h3>J'ai changé de téléphone ou supprimé le jeu : ai-je perdu ma progression ?</h3>
+  <p>La progression est enregistrée uniquement sur le téléphone, sans compte ni serveur. Elle ne peut revenir que par la sauvegarde de votre téléphone (iCloud ou Google), si elle était activée.</p>
+
+  <h3>Faut-il une connexion ou un compte ?</h3>
+  <p>Non. CrocoLight fonctionne sans connexion et sans compte.</p>
+
+  <h2>Confidentialité</h2>
+  <p>CrocoLight ne collecte aucune donnée personnelle. Consultez la <a href="../confidentialite/">politique de confidentialité</a>.</p>
+</main>
+</body>
+</html>
